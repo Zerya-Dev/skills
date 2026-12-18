@@ -36,6 +36,17 @@ Install every skill from this repository:
 npx skills add Zerya-Dev/skills --all
 ```
 
+## 📦 Available skills
+
+| Skill | What it does |
+| --- | --- |
+| [`wghc-git-conventions`](skills/git/wghc-git-conventions/SKILL.md) | Commit, branch, pull request and issue format of WGHC (Wikipop's GitHub Conventions). |
+
+> [!TIP]
+> WGHC applies to every commit, while agents load a skill only when they decide it is relevant.
+> The recommended setup is to paste the body of its `SKILL.md` into your `CLAUDE.md` or
+> `AGENTS.md` instead of installing it; install the skill only where you cannot edit those files.
+
 ## 🗂️ Repository structure
 
 ```text
